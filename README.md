@@ -4,7 +4,6 @@
 
 Nihongo Start là một website hỗ trợ người mới bắt đầu học tiếng Nhật làm quen và ghi nhớ hai bảng chữ cái cơ bản **Hiragana** và **Katakana**.
 
-Website được xây dựng bằng **HTML, CSS và JavaScript**, tập trung vào giao diện đơn giản, trực quan và có tính tương tác để người học có thể luyện tập ngay trên trình duyệt.
 
 ---
 
